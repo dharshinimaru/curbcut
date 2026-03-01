@@ -3,7 +3,7 @@ import "./globals.css";
 import ClientProviders from "./components/ClientProviders";
 
 export const metadata: Metadata = {
-  title: "CurbCut ♿ — Accessibility Map",
+  title: "ClearWay ♿ — Accessibility Map",
   description: "Live equity map and accessible route planner for Seattle",
 };
 

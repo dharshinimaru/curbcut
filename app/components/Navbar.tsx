@@ -20,7 +20,7 @@ export default function Navbar() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-[1000] flex items-center justify-between bg-[#0f1419] px-4 py-3 shadow-lg border-b border-[#2C6E49]/30">
       <Link href="/" className="text-xl font-bold text-[#2C6E49] hover:text-[#3d8b5c] transition-colors">
-        CurbCut ♿
+        ClearWay ♿
       </Link>
       <div className="flex items-center gap-6">
         <ul className="flex gap-6">
